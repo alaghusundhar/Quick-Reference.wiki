@@ -174,39 +174,39 @@ zip myzipfile.zip *.txt
 
 **VI Editor Commands**
 
-Dd -delete current cursor positioned line
-D5d or 5dd - Delete 5 lines below of cursor position
-X- delete single character
-Yy - copy Lin current cursor position line
-Y5y or 5yy - Copy 5 lines below to cursor
-p - paste copied lines below the cursor
-P - paste copied lines above the cursor
-Dw -Delete single word
-u - undo last action
-U - undo all the changes to the current line
-J - join the line
-. Read last action
-W - will move to the beginning of the next word
-nw - will move to the nth word begining
-b - will move beginning of the previous word
-nb - will move beginning of nth previous words
-{  - move backward one paragraph
-} - move forward one paragraph
-0 - will go to home position
-$ - will go to end of line position
-Shift + G = go to last line of the file
-Shift + h = go to first line of the screen
-Shift + Z = Save and Quit
-n= Search strings from top to bottom
-N = Search from bottom to top
-i = insert data before the cursor position
-I = Insert content starting of the line
-a =it will append current line characters
-A= It will append characters from end of the line
-o= It will insert a new line below the cursor
-O = it will insert a new line above the cursor
-S = substitute the stream
-r= replace the current characters
+* Dd -delete current cursor positioned line
+* D5d or 5dd - Delete 5 lines below of cursor position
+* X- delete single character
+* Yy - copy Lin current cursor position line
+* Y5y or 5yy - Copy 5 lines below to cursor
+* p - paste copied lines below the cursor
+* P - paste copied lines above the cursor
+* Dw -Delete single word
+* u - undo last action
+* U - undo all the changes to the current line
+* J - join the line
+* . Read last action
+* W - will move to the beginning of the next word
+* nw - will move to the nth word begining
+* b - will move beginning of the previous word
+* nb - will move beginning of nth previous words
+* {  - move backward one paragraph
+* } - move forward one paragraph
+* 0 - will go to home position
+* $ - will go to end of line position
+* Shift + G = go to last line of the file
+* Shift + h = go to first line of the screen
+* Shift + Z = Save and Quit
+* n= Search strings from top to bottom
+* N = Search from bottom to top
+* i = insert data before the cursor position
+* I = Insert content starting of the line
+* a =it will append current line characters
+* A= It will append characters from end of the line
+* o= It will insert a new line below the cursor
+* O = it will insert a new line above the cursor
+* S = substitute the stream
+* r= replace the current characters
 
 Home key to go to the home of the line
 End key to go to the end of the line
