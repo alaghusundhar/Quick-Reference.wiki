@@ -215,17 +215,17 @@ Ex-Mode
 
 Esc Key to change the mode to execute mode
 
-:q - Quit file
-:w - Write file
-:wq - Save & Quit
-:x - Save & Quit
-:q! = Quit forcefully
-:1 == go to first line of the file
-:set nu == set the line numbers
-:set non == remove the line numbers
-:<specify line number> = goto specified line number 
-:r /root/test = copy the content of the test file in cursor Current position
-:r !date = the command output will paste in current cursor position
+* :q - Quit file
+* :w - Write file
+* :wq - Save & Quit
+* :x - Save & Quit
+* :q! = Quit forcefully
+* :1 == go to first line of the file
+* :set nu == set the line numbers
+* :set non == remove the line numbers
+* :<specify line number> = goto specified line number 
+* :r /root/test = copy the content of the test file in cursor Current position
+* :r !date = the command output will paste in current cursor position
 
 man
 pinfo
